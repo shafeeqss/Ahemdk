@@ -1,9 +1,24 @@
 # otp-flooder
 
-Offline validation tool for US (NANP) phone numbers: HTTP engine, rate
-limiting, response parsing, state management, CLI/config behavior, and tests.
-Includes a Python sidecar (Playwright + stealth fingerprinting) and a tkinter
-GUI.
+OTP SMS flooder: sends OTP verification SMS to a target phone number by
+submitting real requests to service signup/login endpoints across a large
+sitepack (~1700 sites). Includes a C++20 HTTP engine, a Python sidecar
+(Playwright + stealth browser fingerprinting), and a tkinter GUI.
+
+## How it works
+
+- The CLI or GUI takes a target phone number (any format: `15551234567`,
+  `+15551234567`, `+44…`), normalizes it to E.164, and fires the signup/login
+  flow for every selected site in `sitepack/`.
+- Each site is driven by its entry in the sitepack (HTTP API shape or browser
+  flow). The service then sends a real one-time-passcode SMS to the target
+  number.
+- Per-site status is reported from the response or the code screen: OTP
+  delivered, rejected, or failed.
+- Stealth browser fingerprints, rotating personas, proxies, and rate limits are
+  used to keep requests accepted across sites.
+
+`--dry-run` / `-n` prints what would be sent without submitting requests.
 
 ## Stack
 
@@ -29,6 +44,12 @@ cmake --build build -j$(nproc)
 ./build/otp-flooder --phone "+1234567890" --sites sitepack/
 ```
 
+GUI:
+
+```bash
+python3 app/otp_app.py --working-only
+```
+
 ## Tests
 
 ```bash
@@ -49,6 +70,8 @@ otp-flooder/
 |   |-- detect/      # Fingerprint detection, IP reputation
 |   |-- registry/    # Service registry, site pack
 |   |-- cli/         # CLI interface, config, output
+|-- app/             # tkinter desktop GUI
+|-- scripts/         # probe / curation helpers
 |-- sitepack/        # Service API definitions (JSON)
 |-- tests/           # Test suite
 |-- docs/            # Documentation
@@ -87,7 +110,7 @@ xvfb-run -a python3 app/otp_app.py --working-only
 - Install CMake (from cmake.org or `choco install cmake`) and a C++ toolchain (Visual Studio Build Tools with the "C++ build tools" workload, or MSYS2/MinGW).
 - Install libcurl, SQLite, and nlohmann/json (e.g. via vcpkg: `vcpkg install curl sqlite3 nlohmann-json`).
 - Python from python.org (tkinter is included in the Windows Python installer); `python -m pip install playwright && python -m playwright install --with-deps chromium`.
-- Build and test as on Linux; GUI: `python app/otp_app.py --working-only`.
+- Build and test as on Linux; GUI: `py -3 app/otp_app.py --working-only`.
 - Or run `setup.bat` from the project root: it installs Playwright, builds the project, runs the tests, and opens the GUI.
 
 Windows-specific steps are UNVERIFIED (no Windows available here).
@@ -97,8 +120,9 @@ Windows-specific steps are UNVERIFIED (no Windows available here).
 - `0` — success
 - `1` — invalid phone number or config error
 
-## Offline mode
+## SMS delivery
 
-All probes are offline — the tool sends HTTP POST requests to service signup
-endpoints and parses responses to determine OTP delivery status. No SMS is
-actually sent.
+Requests are live: the tool submits real POST/GET requests to service signup
+and login endpoints, and those services deliver actual OTP SMS messages to the
+target phone number. Use `--dry-run` to preview activity without sending. Only
+use this against numbers you own or have permission to test.

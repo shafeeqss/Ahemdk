@@ -1,0 +1,17 @@
+[
+  {"name": "Netflix", "url": "https://netflix.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Hulu", "url": "https://hulu.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Disney+", "url": "https://disneyplus.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "HBO Max", "url": "https://hbo.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Peacock", "url": "https://peacocktv.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Paramount+", "url": "https://paramountplus.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Apple TV+", "url": "https://tv.apple.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Amazon Prime", "url": "https://amazon.com/prime/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "YouTube Premium", "url": "https://youtube.com/premium/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Crunchyroll", "url": "https://crunchyroll.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Vudu", "url": "https://vudu.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Google Play", "url": "https://play.google.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Audible", "url": "https://audible.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Goodreads", "url": "https://goodreads.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Comedy Central", "url": "https://comedycentral.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false}
+]

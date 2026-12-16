@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Uber",
+    "url": "https://uber.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Lyft",
+    "url": "https://lyft.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "DoorDash",
+    "url": "https://doordash.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Uber Eats",
+    "url": "https://ubereats.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Grubhub",
+    "url": "https://grubhub.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Postmates",
+    "url": "https://postmates.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Instacart",
+    "url": "https://instacart.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Shipt",
+    "url": "https://shipt.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Amazon Fresh",
+    "url": "https://amazon.com/fresh/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Waze",
+    "url": "https://waze.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Google Maps",
+    "url": "https://maps.google.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "MapQuest",
+    "url": "https://mapquest.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Zipcar",
+    "url": "https://zipcar.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Turo",
+    "url": "https://turo.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Spin",
+    "url": "https://spin.app/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Bird",
+    "url": "https://bird.co/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Lime",
+    "url": "https://lime.bike/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Jump",
+    "url": "https://jump.bike/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Ride",
+    "url": "https://ride.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "GoPuff",
+    "url": "https://gopuff.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  }
+]

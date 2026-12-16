@@ -1,0 +1,17 @@
+[
+  {"name": "Coursera", "url": "https://coursera.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Udemy", "url": "https://udemy.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "edX", "url": "https://edx.org/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "LinkedIn Learning", "url": "https://linkedin.com/learning/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Skillshare", "url": "https://skillshare.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Pluralsight", "url": "https://pluralsight.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Codecademy", "url": "https://codecademy.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Udacity", "url": "https://udacity.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Brilliant", "url": "https://brilliant.org/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Khan Academy", "url": "https://khanacademy.org/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Duolingo", "url": "https://duolingo.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Babbel", "url": "https://babbel.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Rosetta Stone", "url": "https://rosettastone.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Memrise", "url": "https://memrise.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Quizlet", "url": "https://quizlet.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false}
+]

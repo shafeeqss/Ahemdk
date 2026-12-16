@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Amazon",
+    "url": "https://amazon.com/registration",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "eBay",
+    "url": "https://ebay.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Walmart",
+    "url": "https://walmart.com/account/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Target",
+    "url": "https://target.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Costco",
+    "url": "https://costco.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Best Buy",
+    "url": "https://bestbuy.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Home Depot",
+    "url": "https://homedepot.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Lowe's",
+    "url": "https://lowes.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "IKEA",
+    "url": "https://ikea.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Sephora",
+    "url": "https://sephora.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Ulta",
+    "url": "https://ulta.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Nike",
+    "url": "https://nike.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Adidas",
+    "url": "https://adidas.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Zara",
+    "url": "https://zara.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "H&M",
+    "url": "https://hm.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "ASOS",
+    "url": "https://asos.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Farfetch",
+    "url": "https://farfetch.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Nordstrom",
+    "url": "https://nordstrom.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "REI",
+    "url": "https://rei.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Cabela's",
+    "url": "https://cabelas.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "name": "bankbazaar.com",
+    "url": "",
+    "status": "OTP",
+    "evidence": "of time!)  A verification code has been sent to 15551234567. Please enter the code here to verify",
+    "steps": [
+      "click:button:log in",
+      "submit:text:log in"
+    ],
+    "source": "logs/mass/results.jsonl"
+  },
+  {
+    "name": "bojangles",
+    "url": "https://www.bojangles.com/",
+    "status": "verified-manual",
+    "evidence": "probe: 'Enter the 6-digit code sent to +15551234567' (6 OTP inputs)",
+    "steps": [],
+    "source": "STATUS.md probe/screenshot/user"
+  },
+  {
+    "name": "cashapp",
+    "url": "https://cash.app/signup",
+    "status": "OTP",
+    "evidence": "code sent to your phone We sent the code to (555) 123-4567. Get help Continue Didn\u2019t receive a code? Re",
+    "steps": [
+      "submit:button:create account"
+    ],
+    "source": "logs/otp_batch/results.jsonl"
+  },
+  {
+    "name": "chime",
+    "url": "https://www.chime.com/signup/",
+    "status": "OTP",
+    "evidence": "rify your number  Enter the code sent to: +1 (555) 123-4567  Security code  You can resend the code in 3",
+    "steps": [
+      "submit:button:next"
+    ],
+    "source": "logs/otp_batch/run168/results.jsonl"
+  },
+  {
+    "name": "culvers",
+    "url": "https://www.culvers.com/",
+    "status": "OTP",
+    "evidence": "VERIFY YOUR PHONE #  A code has been sent to:  XXX-XXX-4567  Enter your verification code below.  By con",
+    "steps": [
+      "click:link:sign in",
+      "submit:button:continue"
+    ],
+    "source": "logs/otp_batch/more1/results.jsonl"
+  },
+  {
+    "name": "fancode.com",
+    "url": "",
+    "status": "verified-manual",
+    "evidence": "reprobe: phone tail 4567 confirmed (mass log line 11072 had OTP status, no page_text)",
+    "steps": [],
+    "source": "STATUS.md probe/screenshot/user"
+  },
+  {
+    "name": "fetchrewards",
+    "url": "https://fetchrewards.com/",
+    "status": "submitted_no_otp",
+    "evidence": "number.  Enter the six digit number we sent to 555-123-4567  Didn't get it? Resend in 0:15  Verify Chang",
+    "steps": [
+      "click:button:continue",
+      "submit:button:send code",
+      "submit2:text:verify"
+    ],
+    "source": "logs/otp_batch/more7b/results.jsonl"
+  },
+  {
+    "name": "greenlight",
+    "url": "https://www.greenlight.com/",
+    "status": "OTP",
+    "evidence": "enter the code just sent to the phone number ending in 4567 (Edit) Request new code (01:00)  Didn't get",
+    "steps": [
+      "submit:button:next"
+    ],
+    "source": "logs/otp_batch/run173/results.jsonl"
+  },
+  {
+    "name": "homie",
+    "url": "https://www.homie.com/",
+    "status": "verified-manual",
+    "evidence": "user-confirmed real SMS",
+    "steps": [],
+    "source": "STATUS.md probe/screenshot/user"
+  },
+  {
+    "name": "houzz",
+    "url": "https://www.houzz.com/",
+    "status": "OTP",
+    "evidence": "your text messages We sent a six-digit code to XXX-XXX-4567. Enter it below to verify your number. Didn'",
+    "steps": [
+      "click:link:sign in",
+      "click:link:sign up",
+      "click:button:continue",
+      "click:button:continue",
+      "walk:email email,password password create a password",
+      "walk0:submit:button:sign up"
+    ],
+    "source": "logs/otp_batch/results.jsonl"
+  },
+  {
+    "name": "junehomes",
+    "url": "https://www.junehomes.com/",
+    "status": "OTP",
+    "evidence": "k your phone We\u2019ve sent you a code to login at +15551234567. Continue Resend code Login with a password",
+    "steps": [
+      "click:link:sign up",
+      "click:button:continue",
+      "click:button:continue",
+      "click:text:phone",
+      "submit:button:continue"
+    ],
+    "source": "logs/otp_batch/run150/results.jsonl"
+  },
+  {
+    "name": "lyft",
+    "url": "https://www.lyft.com/rider/signup",
+    "status": "verified-manual",
+    "evidence": "screenshot: 'Code sent - check your text messages'",
+    "steps": [],
+    "source": "STATUS.md probe/screenshot/user"
+  },
+  {
+    "name": "mapquest",
+    "url": "https://mapquest.com/signup",
+    "status": "verified-manual",
+    "evidence": "screenshot: 'Check your phone / Enter the 8-digit code'",
+    "steps": [],
+    "source": "STATUS.md probe/screenshot/user"
+  },
+  {
+    "name": "milanlaser",
+    "url": "https://www.milanlaser.com/",
+    "status": "verified-manual",
+    "evidence": "user-confirmed real SMS",
+    "steps": [],
+    "source": "STATUS.md probe/screenshot/user"
+  },
+  {
+    "name": "noodles",
+    "url": "https://www.noodles.com/",
+    "status": "OTP",
+    "evidence": "Olo Account Sign In YOUR_EMAIL (\u2022\u2022\u2022) \u2022\u2022\u2022-4567 Enter the code sent to your phone to finish",
+    "steps": [
+      "click:link:sign up",
+      "click:link:join",
+      "click:button:continue",
+      "click:text:order now",
+      "click:link:order",
+      "walk0:submit:link:sign up"
+    ],
+    "source": "logs/otp_batch/more3/results.jsonl"
+  },
+  {
+    "name": "partiful.com",
+    "url": "",
+    "status": "OTP",
+    "evidence": "Get the app Sign in or sign up \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\udde6 We sent +1 555-123-4567 a code via SMS Verification Code Didn't rece",
+    "steps": [
+      "click:link:log in",
+      "submit:link:log in"
+    ],
+    "source": "logs/mass/results.jsonl"
+  },
+  {
+    "name": "public",
+    "url": "https://public.com/signup",
+    "status": "verified-manual",
+    "evidence": "screenshot: 'Enter the 6 digit code we texted you' + number shown",
+    "steps": [],
+    "source": "STATUS.md probe/screenshot/user"
+  },
+  {
+    "name": "razorpay.com",
+    "url": "https://razorpay.com/",
+    "status": "OTP",
+    "evidence": "ere. Enter the OTP sent to your phone number  +1 15551234567  Change Resend OTP in 30s Verify  Want to ch",
+    "steps": [
+      "click:text:sign up",
+      "submit:button:continue"
+    ],
+    "source": "logs/mass/results.jsonl"
+  },
+  {
+    "name": "step-bank",
+    "url": "https://www.step.com/",
+    "status": "verified-manual",
+    "evidence": "reprobe: 'Enter the code we sent to (555) 123-4567'",
+    "steps": [],
+    "source": "STATUS.md probe/screenshot/user"
+  },
+  {
+    "name": "tinder",
+    "url": "https://tinder.com/?lang=en",
+    "status": "verified-manual",
+    "evidence": "reprobe: 'We sent a one-time passcode to 15551234567'",
+    "steps": [],
+    "source": "STATUS.md probe/screenshot/user"
+  },
+  {
+    "name": "uber",
+    "url": "https://www.uber.com/us/en/signup/",
+    "status": "OTP",
+    "evidence": "Enter the 4-digit code sent via SMS at (555) 123-4567. Changed your mobile number?  Resend code vi",
+    "steps": [
+      "click:link:log in",
+      "submit:button:continue"
+    ],
+    "source": "logs/otp_batch/results.jsonl"
+  },
+  {
+    "name": "zip",
+    "url": "https://zip.co/us/signup",
+    "status": "OTP",
+    "evidence": "le number A 6 digit code has been sent to +1 (555) 123-4567. One-time passcode input  Hang tight, it mig",
+    "steps": [
+      "click:link:sign in",
+      "submit:button:send code"
+    ],
+    "source": "logs/otp_batch/run153/results.jsonl"
+  },
+  {
+    "name": "zpizza",
+    "url": "https://www.zpizza.com/",
+    "status": "verified-manual",
+    "evidence": "screenshot: Popmenu 'access code to your phone number ****-****-4567'",
+    "steps": [],
+    "source": "STATUS.md probe/screenshot/user"
+  }
+]

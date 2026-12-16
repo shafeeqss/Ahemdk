@@ -1,0 +1,22 @@
+[
+  {"name": "Booking.com", "url": "https://booking.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Airbnb", "url": "https://airbnb.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "TripAdvisor", "url": "https://tripadvisor.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Kayak", "url": "https://kayak.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Skyscanner", "url": "https://skyscanner.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Expedia", "url": "https://expedia.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Hotels.com", "url": "https://hotels.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Agoda", "url": "https://agoda.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Hostelworld", "url": "https://hostelworld.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Viator", "url": "https://viator.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "GetYourGuide", "url": "https://getyourguide.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Klook", "url": "https://klook.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Hopper", "url": "https://hopper.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Travelocity", "url": "https://travelocity.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Orbitz", "url": "https://orbitz.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Priceline", "url": "https://priceline.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Yelp", "url": "https://yelp.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "OpenTable", "url": "https://opentable.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Resy", "url": "https://resy.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Turo", "url": "https://turo.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false}
+]

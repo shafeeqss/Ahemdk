@@ -1,0 +1,25 @@
+{
+  "site": "JW.org — Request a Visit",
+  "url": "https://www.jw.org/en/library/request-a-visit/",
+  "phases": [
+    { "id": 1, "name": "LAUNCH",  "desc": "pooled context, stable fingerprint" },
+    { "id": 2, "name": "NAVIGATE", "goto": "https://www.jw.org/en/library/request-a-visit/" },
+    { "id": 3, "name": "OPEN", "steps": [
+      { "click": { "role": "combobox", "name": "Country", "fallbacks": ["select#country","select[name*=country]", "select", "input[autocomplete=country]"] } },
+      { "fill":  { "selector": "select#country,select[name*=country]", "value": "United States" } },
+      { "wait_for": { "selector": "input[type=tel]", "timeout_ms": 15000, "fallbacks": ["input[name*=phone]", "input[autocomplete=tel]", "input[placeholder*=phone]"] } }
+    ] },
+    { "id": 4, "name": "FILL", "steps": [
+      { "fill":  { "selector": "input[type=tel]", "value": "{{NATIONAL}}", "jitter_ms": [40,120] } },
+      { "fill":  { "selector": "input[name*=name],input[placeholder*=name]", "value": "{{NAME}}" } },
+      { "fill":  { "selector": "input[name*=email],input[autocomplete=email]", "value": "{{EMAIL}}" } },
+      { "fill":  { "selector": "input[name*=zip],input[autocomplete=postal]", "value": "{{ZIP}}" } }
+    ] },
+    { "id": 5, "name": "SUBMIT", "steps": [
+      { "click": { "role": "button", "name": "Request a Visit", "fallbacks": ["button[type=submit]", "input[type=submit]", "button*visit", "#requestBtn", "a*=request-a-visit"] } }
+    ] },
+    { "id": 6, "name": "CONFIRM", "steps": [
+      { "expect_text": { "regex": "visit|confirmed|confirm|schedule|confirmation|thanks|thank you", "timeout_ms": 20000 } }
+    ] }
+  ]
+}

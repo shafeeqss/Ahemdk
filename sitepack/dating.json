@@ -1,0 +1,17 @@
+[
+  {"name": "Match.com", "url": "https://match.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "eHarmony", "url": "https://eharmony.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "OkCupid", "url": "https://okcupid.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Bumble", "url": "https://bumble.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Tinder", "url": "https://tinder.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Hinge", "url": "https://hinge.co/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Badoo", "url": "https://badoo.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "AdultFriendFinder", "url": "https://adultfriendfinder.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "AshleyMadison", "url": "https://ashleymadison.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Plenty of Fish", "url": "https://plentyoffish.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Zoosk", "url": "https://zoosk.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "ChristianMingle", "url": "https://christianmingle.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "SilverSingles", "url": "https://silver_singles.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "OurTime", "url": "https://ourtime.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Lex", "url": "https://lex.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false}
+]

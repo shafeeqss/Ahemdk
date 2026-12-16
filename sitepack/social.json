@@ -1,0 +1,22 @@
+[
+  {"name": "Facebook", "url": "https://facebook.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Instagram", "url": "https://instagram.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Twitter/X", "url": "https://x.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "TikTok", "url": "https://tiktok.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Pinterest", "url": "https://pinterest.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Reddit", "url": "https://reddit.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Discord", "url": "https://discord.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Slack", "url": "https://slack.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Signal", "url": "https://signal.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Telegram", "url": "https://telegram.org/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "WhatsApp", "url": "https://whatsapp.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "LINE", "url": "https://line.me/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Viber", "url": "https://viber.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Snapchat", "url": "https://snapchat.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "BeReal", "url": "https://bereal.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Twitch", "url": "https://twitch.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "YouTube", "url": "https://youtube.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false},
+  {"name": "Spotify", "url": "https://spotify.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "SoundCloud", "url": "https://soundcloud.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "code", "requires_browser": false},
+  {"name": "Medium", "url": "https://medium.com/signup", "method": "POST", "body_template": {"phone": "{{phone}}"}, "expected_success_pattern": "verify", "requires_browser": false}
+]

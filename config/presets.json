@@ -1,0 +1,4117 @@
+[
+  {
+    "name": "tinder",
+    "target_site": "Tinder",
+    "url": "https://www.tinder.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.tinder.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Log in",
+              "fallbacks": [
+                "button*=login",
+                "button*=sign in",
+                "#loginBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone-input",
+                "#phoneInput",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next",
+                "button[type=submit]"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|confirm",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "bumble",
+    "target_site": "Bumble",
+    "url": "https://bumble.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://bumble.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumberInput"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "hinge",
+    "target_site": "Hinge",
+    "url": "https://hinge.co/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://hinge.co/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Get started",
+              "fallbacks": [
+                "button*=get started",
+                "button*=sign up",
+                "#getStarted"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone-input",
+                "#phone",
+                "#phone-input"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|confirm",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "okcupid",
+    "target_site": "OkCupid",
+    "url": "https://www.okcupid.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.okcupid.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "cherry",
+    "target_site": "Cherry",
+    "url": "https://www.cherry.la/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.cherry.la/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "her",
+    "target_site": "HER",
+    "url": "https://herapp.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://herapp.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumberInput"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "healthtap",
+    "target_site": "HealthTap",
+    "url": "https://www.healthtap.com/",
+    "count": 100,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.healthtap.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "teladoc",
+    "target_site": "Teladoc",
+    "url": "https://www.teladoc.com/",
+    "count": 100,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.teladoc.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "calm",
+    "target_site": "Calm",
+    "url": "https://www.calm.com/",
+    "count": 100,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.calm.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "headspace",
+    "target_site": "Headspace",
+    "url": "https://www.headspace.com/",
+    "count": 100,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.headspace.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneInput"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "coursera",
+    "target_site": "Coursera",
+    "url": "https://www.coursera.org/",
+    "count": 100,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.coursera.org/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Join for free",
+              "fallbacks": [
+                "button*=join",
+                "button*=sign up",
+                "#joinBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "roblox",
+    "target_site": "Roblox",
+    "url": "https://www.roblox.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.roblox.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "epicgames",
+    "target_site": "Epic Games",
+    "url": "https://www.epicgames.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.epicgames.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign in",
+              "fallbacks": [
+                "button*=sign in",
+                "button*=login",
+                "#signInBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "steam",
+    "target_site": "Steam",
+    "url": "https://store.steampowered.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://store.steampowered.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign in",
+              "fallbacks": [
+                "button*=sign in",
+                "button*=login",
+                "#signin"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#login_phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "paypal",
+    "target_site": "PayPal",
+    "url": "https://www.paypal.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.paypal.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "square",
+    "target_site": "Square",
+    "url": "https://squareup.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://squareup.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "robinhood",
+    "target_site": "Robinhood",
+    "url": "https://robinhood.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://robinhood.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumberInput"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "revolut",
+    "target_site": "Revolut",
+    "url": "https://www.revolut.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.revolut.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "coinbase",
+    "target_site": "Coinbase",
+    "url": "https://www.coinbase.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.coinbase.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "kraken",
+    "target_site": "Kraken",
+    "url": "https://www.kraken.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.kraken.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "geico",
+    "target_site": "Geico",
+    "url": "https://www.geico.com/signup/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.geico.com/signup/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Get started",
+              "fallbacks": [
+                "button*=get started",
+                "button*=sign up",
+                "#getStarted"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "statefarm",
+    "target_site": "State Farm",
+    "url": "https://www.statefarm.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.statefarm.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "allstate",
+    "target_site": "Allstate",
+    "url": "https://www.allstate.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.allstate.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "liberty",
+    "target_site": "Liberty Mutual",
+    "url": "https://www.libertymutual.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.libertymutual.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "policygenius",
+    "target_site": "Policygenius",
+    "url": "https://www.policygenius.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.policygenius.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "hippo",
+    "target_site": "Hippo",
+    "url": "https://www.hippo.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.hippo.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "metromile",
+    "target_site": "Metromile",
+    "url": "https://www.metromile.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.metromile.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "angies",
+    "target_site": "Angie's List",
+    "url": "https://www.angieslist.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.angieslist.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "thumbtack",
+    "target_site": "Thumbtack",
+    "url": "https://www.thumbtack.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.thumbtack.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "taskrabbit",
+    "target_site": "TaskRabbit",
+    "url": "https://www.taskrabbit.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.taskrabbit.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "yelp",
+    "target_site": "Yelp",
+    "url": "https://www.yelp.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.yelp.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "therapy",
+    "target_site": "Therapy.com",
+    "url": "https://www.therapy.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.therapy.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "betterhelp",
+    "target_site": "BetterHelp",
+    "url": "https://www.betterhelp.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.betterhelp.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Get started",
+              "fallbacks": [
+                "button*=get started",
+                "button*=sign up",
+                "#getStarted"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "lyra",
+    "target_site": "Lyra Health",
+    "url": "https://www.lyrahealth.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.lyrahealth.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "talkspace",
+    "target_site": "Talkspace",
+    "url": "https://www.talkspace.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.talkspace.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "zillow_rentals",
+    "target_site": "Zillow Rentals",
+    "url": "https://www.zillow.com/rentals/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.zillow.com/rentals/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "apartments",
+    "target_site": "Apartments.com",
+    "url": "https://www.apartments.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.apartments.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "craigslist",
+    "target_site": "Craigslist",
+    "url": "https://craigslist.org/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://craigslist.org/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "vrbo",
+    "target_site": "VRBO",
+    "url": "https://www.vrbo.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.vrbo.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "airbnb",
+    "target_site": "Airbnb",
+    "url": "https://www.airbnb.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.airbnb.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "udemy",
+    "target_site": "Udemy",
+    "url": "https://www.udemy.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.udemy.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "khan",
+    "target_site": "Khan Academy",
+    "url": "https://www.khanacademy.org/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.khanacademy.org/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "edx",
+    "target_site": "edX",
+    "url": "https://www.edx.org/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.edx.org/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "pluralsight",
+    "target_site": "Pluralsight",
+    "url": "https://www.pluralsight.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.pluralsight.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "linkedin",
+    "target_site": "LinkedIn",
+    "url": "https://www.linkedin.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.linkedin.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Join now",
+              "fallbacks": [
+                "button*=join",
+                "button*=sign up",
+                "#joinBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "zocdoc",
+    "target_site": "Zocdoc",
+    "url": "https://www.zocdoc.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.zocdoc.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "avvo",
+    "target_site": "Avvo",
+    "url": "https://www.avvo.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.avvo.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "expedia",
+    "target_site": "Expedia",
+    "url": "https://www.expedia.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.expedia.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "doordash",
+    "target_site": "DoorDash",
+    "url": "https://www.doordash.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.doordash.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "uber",
+    "target_site": "Uber",
+    "url": "https://www.uber.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.uber.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "fitbit",
+    "target_site": "Fitbit",
+    "url": "https://www.fitbit.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.fitbit.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone",
+                "#phoneNumber"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "peloton",
+    "target_site": "Peloton",
+    "url": "https://www.onepeloton.com/",
+    "count": 150,
+    "delay_seconds": 3,
+    "sender_rotation": true,
+    "phases": [
+      {
+        "id": 1,
+        "name": "LAUNCH"
+      },
+      {
+        "id": 2,
+        "name": "NAVIGATE",
+        "goto": "https://www.onepeloton.com/"
+      },
+      {
+        "id": 3,
+        "name": "OPEN",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Sign up",
+              "fallbacks": [
+                "button*=signup",
+                "button*=sign up",
+                "#signupBtn"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FILL",
+        "steps": [
+          {
+            "fill": {
+              "selector": "input[name=\"phone\"],input[name=\"phoneNumber\"],input[type=\"tel\"]",
+              "fallbacks": [
+                "input.phone",
+                "#phone"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "SUBMIT",
+        "steps": [
+          {
+            "click": {
+              "role": "button",
+              "name": "Continue",
+              "fallbacks": [
+                "button*=continue",
+                "button*=next"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "CONFIRM",
+        "steps": [
+          {
+            "expect_text": {
+              "regex": "code|verify|otp|sent|check",
+              "timeout_ms": 15000
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

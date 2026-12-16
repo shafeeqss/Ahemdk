@@ -1,0 +1,19 @@
+# Build directories
+build/
+build-*/
+cmake-build*/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Compiled objects
+*.o
+*.out
+*.a
+*.so
+
+# Local state and secrets
+.env
+.env.*
+*.log

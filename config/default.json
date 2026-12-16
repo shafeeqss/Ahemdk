@@ -1,0 +1,27 @@
+{
+  "version": "1.0",
+  "phone": "+1234567890",
+  "phase": "full",
+  "rate_limit": {
+    "per_phone_per_minute": 10,
+    "per_ip_per_minute": 20,
+    "exponential_backoff": true,
+    "jitter_ms": [200, 15000]
+  },
+  "browser": {
+    "stealth": true,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "viewport": [1920, 1080],
+    "real_browser": true
+  },
+  "proxy": {
+    "enabled": false,
+    "type": "residential",
+    "rotation": true
+  },
+  "output": {
+    "format": "json",
+    "probe_records": true,
+    "evidence_grade": true
+  }
+}

@@ -1,0 +1,525 @@
+[
+  {
+    "name": "Google",
+    "url": "https://accounts.google.com/signin/v2/web/recoveryidentifier?service=accountsettings&flowName=GlifWebSignIn&flowEntry=AddSession",
+    "method": "POST",
+    "body_template": {
+      "identifier": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Facebook",
+    "url": "https://facebook.com/api/v1/phone/verify",
+    "method": "POST",
+    "body_template": {
+      "phone": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Twitter/X",
+    "url": "https://x.com/i/api/1.1/accounts/who_is_here.json",
+    "method": "POST",
+    "body_template": {
+      "phone_number": "+{{phone}}",
+      "send_method": "sms"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Instagram",
+    "url": "https://instagram.com/api/v1/accounts/send_confirmation_code/",
+    "method": "POST",
+    "body_template": {
+      "phone": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "TikTok",
+    "url": "https://www.tiktok.com/api/sms/send/",
+    "method": "POST",
+    "body_template": {
+      "phone_number": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "WhatsApp",
+    "url": "https://whatsapp.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone_number": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Discord",
+    "url": "https://discord.com/api/v9/flows/recovery",
+    "method": "POST",
+    "body_template": {
+      "phone": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Reddit",
+    "url": "https://www.reddit.com/api/v1/verify_phone",
+    "method": "POST",
+    "body_template": {
+      "phone": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Amazon",
+    "url": "https://www.amazon.com/api/phone/verify",
+    "method": "POST",
+    "body_template": {
+      "phone": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Apple",
+    "url": "https://appleid.apple.com/auth/verify/phone",
+    "method": "POST",
+    "body_template": {
+      "phone": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Geico",
+    "url": "https://www.geico.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "State Farm",
+    "url": "https://www.statefarm.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Allstate",
+    "url": "https://www.allstate.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Liberty Mutual",
+    "url": "https://www.libertymutual.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Angie's List",
+    "url": "https://www.angieslist.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Thumbtack",
+    "url": "https://www.thumbtack.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "TaskRabbit",
+    "url": "https://www.taskrabbit.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Yelp",
+    "url": "https://www.yelp.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Therapy.com",
+    "url": "https://www.therapy.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "BetterHelp",
+    "url": "https://www.betterhelp.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Lyra Health",
+    "url": "https://www.lyrahealth.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Talkspace",
+    "url": "https://www.talkspace.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Compare.com",
+    "url": "https://www.compare.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Policygenius",
+    "url": "https://www.policygenius.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Hippo",
+    "url": "https://www.hippo.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Root Insurance",
+    "url": "https://www.rootinsurance.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Metromile",
+    "url": "https://www.metromile.com/signup",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Zillow Rentals",
+    "url": "https://www.zillow.com/rentals/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Apartments.com",
+    "url": "https://www.apartments.com/renters/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Craigslist",
+    "url": "https://craigslist.org/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "VRBO",
+    "url": "https://www.vrbo.com/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Airbnb",
+    "url": "https://www.airbnb.com/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Udemy",
+    "url": "https://www.udemy.com/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "edX",
+    "url": "https://www.edx.org/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Pluralsight",
+    "url": "https://www.pluralsight.com/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/checkpoint/sms/resend",
+    "method": "POST",
+    "body_template": {
+      "phone": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Zocdoc",
+    "url": "https://www.zocdoc.com/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Avvo",
+    "url": "https://www.avvo.com/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "AccountingNow",
+    "url": "https://www.accountingnow.com/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Expedia",
+    "url": "https://www.expedia.com/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "DoorDash",
+    "url": "https://www.doordash.com/api/auth/sms",
+    "method": "POST",
+    "body_template": {
+      "phone": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Uber",
+    "url": "https://uber.com/api/v1/auth/sms",
+    "method": "POST",
+    "body_template": {
+      "phone": "+{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "suppress_auto_fields": true
+  },
+  {
+    "name": "Fitbit",
+    "url": "https://www.fitbit.com/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Peloton",
+    "url": "https://www.onepeloton.com/",
+    "method": "POST",
+    "body_template": {
+      "phone": "{{phone}}"
+    },
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Twitch",
+    "url": "https://passport.twitch.tv/api/v1/phonenumber/validation",
+    "method": "POST",
+    "body_template": {
+      "phone_number": "+{{phone}}"
+    },
+    "expected_success_pattern": "phone_number",
+    "suppress_auto_fields": true,
+    "requires_browser": false,
+    "headers": {
+      "Client-Id": "kd1unbe49dd60jo554971ckz2la4f",
+      "Origin": "https://www.twitch.tv",
+      "Referer": "https://www.twitch.tv/",
+      "Client-Version": "1.24.33"
+    }
+  }
+]

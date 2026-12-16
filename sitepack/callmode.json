@@ -1,0 +1,14 @@
+[
+  {"name": "Angi", "url": "https://angi.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "code", "requires_browser": true, "call_mode": true},
+  {"name": "Thumbtack", "url": "https://thumbtack.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "verify", "requires_browser": true, "call_mode": true},
+  {"name": "Networx", "url": "https://networx.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "code", "requires_browser": true, "call_mode": true},
+  {"name": "Modernize", "url": "https://modernize.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "code", "requires_browser": true, "call_mode": true},
+  {"name": "EverQuote", "url": "https://everquote.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "verify", "requires_browser": true, "call_mode": true},
+  {"name": "Insurify", "url": "https://insurify.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "code", "requires_browser": true, "call_mode": true},
+  {"name": "LendingTree", "url": "https://lendingtree.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "code", "requires_browser": true, "call_mode": true},
+  {"name": "Sunrun", "url": "https://sunrun.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "verify", "requires_browser": true, "call_mode": true},
+  {"name": "EnergySage", "url": "https://energysage.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "code", "requires_browser": true, "call_mode": true},
+  {"name": "Rocket Mortgage", "url": "https://rocketmortgage.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "code", "requires_browser": true, "call_mode": true},
+  {"name": "Zillow", "url": "https://zillow.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "verify", "requires_browser": true, "call_mode": true},
+  {"name": "Policygenius", "url": "https://policygenius.com/quote", "method": "POST", "body_template": {"phone": "{{phone}}", "service": "quote"}, "expected_success_pattern": "code", "requires_browser": true, "call_mode": true}
+]

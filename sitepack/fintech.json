@@ -1,0 +1,163 @@
+[
+  {
+    "name": "CashApp",
+    "url": "https://cash.app/signup",
+    "method": "POST",
+    "headers": {"Content-Type": "application/json"},
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verification code",
+    "requires_browser": false
+  },
+  {
+    "name": "Venmo",
+    "url": "https://venmo.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "PayPal",
+    "url": "https://paypal.com/webapps/mobile/autocreate",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Stripe",
+    "url": "https://dashboard.stripe.com/register",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Square",
+    "url": "https://squareup.com/register",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Robinhood",
+    "url": "https://robinhood.com/signUp/phone",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Wealthfront",
+    "url": "https://wealthfront.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Betterment",
+    "url": "https://betterment.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "SoFi",
+    "url": "https://sofi.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Chime",
+    "url": "https://chime.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Varo",
+    "url": "https://varo.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Current",
+    "url": "https://current.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Brex",
+    "url": "https://brex.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Mercury",
+    "url": "https://mercury.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "Binance",
+    "url": "https://binance.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Coinbase",
+    "url": "https://coinbase.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Kraken",
+    "url": "https://kraken.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  },
+  {
+    "name": "eToro",
+    "url": "https://etoro.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Webull",
+    "url": "https://webull.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "code",
+    "requires_browser": false
+  },
+  {
+    "name": "Fidelity",
+    "url": "https://fidelity.com/signup",
+    "method": "POST",
+    "body_template": {"phone": "{{phone}}"},
+    "expected_success_pattern": "verify",
+    "requires_browser": false
+  }
+]

@@ -4,6 +4,8 @@ OTP SMS flooder: sends OTP verification SMS to a target phone number by
 submitting real requests to service signup/login endpoints across a large
 sitepack (~1700 sites). Includes a C++20 HTTP engine, a Python sidecar
 (Playwright + stealth browser fingerprinting), and a tkinter GUI.
+assisted with ai
+
 
 ## How it works
 
